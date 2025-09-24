@@ -129,7 +129,7 @@
     "@storybook/addon-links": "latest",
     "@storybook/addon-onboarding": "^9.0.18",
     "@storybook/addon-vitest": "9.0.18",
-    "@storybook/nextjs-vite": "^9.0.18",
+    "@storybook/nextjs-vite": "^9.1.8",
     "@testing-library/jest-dom": "latest",
     "@types/node": "^24.3.0",
     "@types/react": "^19.1.8",
